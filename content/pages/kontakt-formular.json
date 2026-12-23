@@ -1,0 +1,14 @@
+{
+  "path": "/kontakt/formular",
+  "title": "Formular",
+  "heroTitle": "Kontaktieren Sie uns",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "type": "kontaktformular"
+        }
+      ]
+    }
+  ]
+}

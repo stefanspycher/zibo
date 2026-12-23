@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Stefanie Liesch",
+    "role": "Leitung, Mailbox, Inserate",
+    "image": "/assets/team/stefanie-liesch.jpg",
+    "id": "h.he8q5tw03bgu"
+  },
+  {
+    "name": "Sabine Mangold",
+    "role": "Korrekturlesen",
+    "image": "/assets/team/sabine-mangold.jpg",
+    "id": "h.nkhhybhl5avd"
+  },
+  {
+    "name": "Karin Schär",
+    "role": "Adressverwaltung, Inserate",
+    "image": "/assets/team/karin-schaer.jpg",
+    "id": "h.3sfsgtm37897"
+  },
+  {
+    "name": "Renate Betschart",
+    "role": "Finanzen",
+    "image": "/assets/team/renate-betschart.jpg",
+    "id": "h.r08gqpp7x6vx"
+  },
+  {
+    "name": "Philippe Tripolo",
+    "role": "Layout",
+    "image": "/assets/team/philippe-tripolo.jpg",
+    "id": "h.n2iaiowq8lpo"
+  },
+  {
+    "name": "Stefan Spycher",
+    "role": "Layout, IT, Web",
+    "image": "/assets/team/stefan-spycher.jpg",
+    "id": "h.8ys6jg678ih8"
+  }
+]

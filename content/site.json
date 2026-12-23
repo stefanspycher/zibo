@@ -1,0 +1,48 @@
+{
+  "name": "Zingge-Bott",
+  "tagline": "Ormalinger Dorfzeitung",
+  "lang": "de-CH",
+  "draft": true,
+  "logo": "/assets/logo.png",
+  "heroImage": "/assets/dorf.jpg",
+  "nav": [
+    {
+      "label": "Startseite",
+      "href": "/startseite"
+    },
+    {
+      "label": "Publizieren",
+      "href": "/publizieren"
+    },
+    {
+      "label": "Kontakt",
+      "children": [
+        {
+          "label": "Formular",
+          "href": "/kontakt/formular"
+        },
+        {
+          "label": "Über uns",
+          "href": "/kontakt/über-uns"
+        }
+      ]
+    }
+  ],
+  "footer": [
+    [
+      "ZINGGE-BOTT",
+      "Ormalinger Dorfzeitung"
+    ],
+    [
+      "Konsumstrasse 91a",
+      "4466 Ormalingen"
+    ],
+    [
+      "Telefon: +41 (0)61 983 15 08",
+      "EMail: [info@zingge-bott.ch](mailto:info@zingge-bott.ch)"
+    ],
+    [
+      "IBAN: CH84 0076 9436 1768 9200 1"
+    ]
+  ]
+}

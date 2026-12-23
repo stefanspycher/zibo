@@ -1,0 +1,22 @@
+{
+  "title": "Kontaktformular Webseite",
+  "src": "https://docs.google.com/forms/d/e/1FAIpQLSdNTpPsrARjwzV6UAAW9HEhLniysHsUF6q9giBCXxCs9sr-nQ/viewform",
+  "heading": "Treten Sie mit uns in Kontakt!",
+  "fields": [
+    {
+      "label": "Name, Vorname",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Email",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Nachricht",
+      "type": "textarea",
+      "required": true
+    }
+  ]
+}

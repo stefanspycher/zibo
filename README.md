@@ -1,0 +1,15 @@
+# Zingge-Bott website (draft)
+
+Static site, no runtime dependencies. Not deployed anywhere.
+
+- `content/site.json`: navigation, footer, logo, draft flag (banner and noindex)
+- `content/data/`: issue dates, team, templates, contact form
+- `content/pages/`: one file per page, made of sections and blocks
+- `src/`: block components, layout, styles
+- `crawl/`: the original HTML and images, crawled 2026-12-23
+- `tools/crawl.py`, `tools/compare.py`: crawl the live site; compare the crawl with `dist/`
+
+`node build.mjs` builds `dist/`, `node build.mjs --preview` builds `preview/`.
+`wrangler.jsonc` serves `dist/` as Cloudflare static assets.
+
+Google's image links expire. If the crawler reports a 403 for an image, run it again.

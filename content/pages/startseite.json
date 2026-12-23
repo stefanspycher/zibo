@@ -1,0 +1,144 @@
+{
+  "path": "/startseite",
+  "aliases": [
+    "/"
+  ],
+  "title": "Startseite",
+  "heroTitle": "Herzlich willkommen beim Zingge-Bott",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Geschätzte Besucherinnen, geschätzte Besucher"
+        },
+        {
+          "type": "text",
+          "text": "Es freut uns sehr, Sie auf unserer Homepage begrüssen zu dürfen. Hier finden Sie alle nötigen Informationen rund um die Ormalinger Dorfzeitung!"
+        },
+        {
+          "type": "text",
+          "text": "Ihr Zingge-Bott-Team"
+        }
+      ]
+    },
+    {
+      "style": "band",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Ausgaben",
+          "id": "h.a6ie3n54sgiu"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "ausgaben"
+        }
+      ]
+    },
+    {
+      "style": "band",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Sie liefern, wir publizieren",
+          "id": "h.alvc3bsdhrtm"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Wir unterscheiden je nach Inhalt nach unterschiedlichen Publikationen:"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Bericht",
+          "id": "h.p78lhpqt3puq"
+        },
+        {
+          "type": "text",
+          "text": "Beim Bericht wird über einen Anlass berichtet, welcher bereits stattgefunden hat."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Leserbrief"
+        },
+        {
+          "type": "text",
+          "text": "Wir freuen uns über Ihre Einsendungen. Bitte beachten Sie die vorgegebenen [Richtlinien.](/publizieren)"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Veranstaltung",
+          "id": "h.cc6zgk28fxnf"
+        },
+        {
+          "type": "text",
+          "text": "Hierbei handelt es sich um eine Vorankündigung eines noch bevorstehenden Anlasses."
+        },
+        {
+          "type": "text",
+          "text": "Bitte verwenden Sie für Vorankündigungen von Veranstaltungen unsere Vorlage 1/4-Seite hoch."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Inserat"
+        },
+        {
+          "type": "text",
+          "text": "Ist zeitunabhängig und in der Regel kostenpflichtig."
+        },
+        {
+          "type": "text",
+          "text": "Bitte verwenden Sie für Inserate unsere Vorlagen, zu finden unter [Publizieren.](/publizieren)"
+        },
+        {
+          "type": "text",
+          "text": "Die Ormalinger Dorfzeitung erscheint 11 mal jährlich gratis in allen Ormalinger Haushalten."
+        }
+      ]
+    },
+    {
+      "style": "band",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Abonnieren",
+          "id": "h.ww4g7k84fstf"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Die Ormalinger Dorfzeitung erscheint 11 mal jährlich gratis in allen Ormalinger Haushalten."
+        },
+        {
+          "type": "text",
+          "text": "Gerne lassen wir den Zingge-Bott auch an Auswärtige zukommen."
+        },
+        {
+          "type": "text",
+          "text": "Kosten Jahresabo: CHF 50.00"
+        },
+        {
+          "type": "text",
+          "text": "Um den Zingge-Bott zu abonnieren rufen Sie uns bitte an oder schreiben eine E-Mail an info@zingge-bott.ch."
+        }
+      ]
+    }
+  ]
+}

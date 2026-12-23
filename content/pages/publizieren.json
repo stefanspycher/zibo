@@ -1,0 +1,174 @@
+{
+  "path": "/publizieren",
+  "title": "Publizieren",
+  "heroTitle": "Publizieren im Zingge-Bott",
+  "sections": [
+    {
+      "style": "band",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Vorlagen",
+          "id": "h.2fmtlcwvyj3h"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "vorlagen"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bitte achten Sie auf den [Redaktionsschluss,](/startseite) zu spät eingesendete Publikationen können grundsätzlich nicht mehr beachtet werden."
+        },
+        {
+          "type": "text",
+          "text": "Über Richtigkeit oder Vollständigkeit von Einsendungen kann der Zingge-Bott keine Haftung übernehmen. Für Bilder und Fotos setzen wir die Freigabe zur Publikation voraus, die Verantwortung liegt beim Einsender."
+        }
+      ]
+    },
+    {
+      "style": "split",
+      "image": "/assets/bericht.jpg",
+      "alt": "",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Bericht",
+          "id": "h.j4qp8g9mh9dd"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Beim Bericht wird über einen Anlass berichtet, welcher bereits stattgefunden hat.",
+            "Bitte senden Sie uns den Bericht und die Fotos in nur einer Mail. Sollte die Mail zu gross werden, können Sie die Dateien auf einem Cloud-Speicherdienst speichern und uns den entsprechenden Link zukommen lassen oder Sie verwenden einen Onlinedienst zum Versenden grosser Dateien.",
+            "Bitte lassen Sie uns nur die Endversion zukommen, nach dem Einreichen sind Änderungen grundsätzlich nicht mehr möglich.",
+            "Liefern Sie max. fünf Bilder mit, Sie sind für die Auswahl der Bilder zuständig.",
+            "Reichen Sie den Bericht an info@zingge-bott.ch ein."
+          ]
+        }
+      ]
+    },
+    {
+      "style": "split",
+      "image": "/assets/leserbriefe.png",
+      "alt": "",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Leserbriefe",
+          "id": "h.k7b15z912mz2"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Maxmimale Zeichenvorgabe ca 2'000 inkl. Leerzeichen.",
+            "Leserbriefe werden kostenlos publiziert, wenn man in Ormalingen wohnhaft ist.",
+            "Das oberste Gebot für den Umgang mit Leserbriefen ist die Gleichbehandlung.",
+            "Leserbriefe dürfen weder gegen Anstand noch Sitte und Menschenwürde verstossen. Sie dürfen auch niemanden persönlich verletzen oder diskriminieren und keinen verleumderischen Charakter aufweisen. Persönliche Streitigkeiten oder Nachbarschafts-Auseinandersetzungen, die nicht von öffentlichem Interesse sind, sind kein Thema in der Rubrik Leserbriefe. Dies festzustellen, behält sich das Redaktionsteam vom Zingge-Bott vor.",
+            "Es werden zu Leserbriefen normalerweise keine Fotos veröffentlicht.",
+            "Das Redaktionsteam behält sich Kürzungen vor. Wenn immer möglich werden die Beiträge zur Überarbeitung an den Verfasser zurückgesendet.",
+            "Schleichwerbung, Veranstaltungshinweise oder Spendenaufrufe haben hier nichts verloren.",
+            "Leserbriefe sind persönliche Meinungen des jeweiligen Verfassers und müssen nicht mit der Meinung des Zingge-Bott’s übereinstimmen. Das Redaktionsteam übernimmt daher keine Verantwortung und Haftung für diese Inhalte.",
+            "Leserbriefverfasser haben keinen Rechtsanspruch auf Abdruck ihrer Zuschriften.",
+            "Das Redaktionsteam behält sich vor, Leserbriefe ohne weitere Begründung nicht zu veröffentlichen.",
+            "Das Redaktionsteam ist bestrebt möglichst viele Meinungen zu publizieren. Wenn nicht genügend Platz vorhanden ist, behalten wir uns das Recht vor, Texte auf eine nächste Ausgabe zu verschieben oder nicht zu veröffentlichen."
+          ]
+        }
+      ]
+    },
+    {
+      "style": "split",
+      "image": "/assets/veranstaltung.jpg",
+      "alt": "",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Veranstaltung",
+          "id": "h.7snz8rqijn8u"
+        },
+        {
+          "type": "text",
+          "text": "Bitte beachten Sie:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Bei \"Veranstaltungen\" handelt es sich um eine Vorankündigung eines noch bevorstehenden Anlasses.",
+            "Bitte lassen Sie uns nur die Endversion zukommen, nach dem Einreichen sind Änderungen grundsätzlich nicht mehr möglich.",
+            "Reichen Sie die Veranstaltungsvorankündigung an info@zingge-bott.ch ein.",
+            "Bitte verwenden Sie für Vorankündigungen von Veranstaltungen unsere Vorlage 1/4-Seite hoch:"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "split",
+      "image": "/assets/inserate.jpg",
+      "alt": "",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Inserate",
+          "id": "h.srrg9hvrnv1j"
+        },
+        {
+          "type": "text",
+          "text": "Bitte beachten Sie:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Inserate sind Zeitunabhängig und dienen als Werbezweck.",
+            "Bitte lassen Sie uns nur die Endversion zukommen, nach dem Einreichen sind Änderungen grundsätzlich nicht mehr möglich.",
+            "Reichen Sie Ihr Inserat an info@zingge-bott.ch ein.",
+            "Bitte verwenden Sie für Inserate unsere Vorlagen"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Preise:"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "1/8 quer:",
+              "50.--",
+              "(91mm*61mm)"
+            ],
+            [
+              "1/4 quer:",
+              "100.--",
+              "(186mm*61mm)"
+            ],
+            [
+              "1/4 hoch:",
+              "100.--",
+              "(91mm * 126mm)"
+            ],
+            [
+              "1/2 quer:",
+              "200.--",
+              "(186mm * 126mm)"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Preise für farbige Inserate jeder Grösse sind nach Absprache und nur für die Rückseite mit Einschränkungen möglich."
+        }
+      ]
+    }
+  ]
+}
