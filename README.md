@@ -1,6 +1,6 @@
 # Zingge-Bott website (draft)
 
-Static site, no runtime dependencies. Not deployed anywhere.
+Static site, no runtime dependencies. Cloudflare publishes `main` to https://zingge-bott.stefan-028.workers.dev (draft; the official site is still www.zingge-bott.ch).
 
 - `content/site.json`: navigation, footer, logo, draft flag (banner and noindex)
 - `content/data/`: issue dates, team, templates, contact form
