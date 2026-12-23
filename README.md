@@ -7,9 +7,14 @@ Static site, no runtime dependencies. Not deployed anywhere.
 - `content/pages/`: one file per page, made of sections and blocks
 - `src/`: block components, layout, styles
 - `crawl/`: the original HTML and images, crawled 2026-12-23
-- `tools/crawl.py`, `tools/compare.py`: crawl the live site; compare the crawl with `dist/`
+- `tools/crawl.py`, `tools/compare.py`: crawl the live site; compare the crawl with `dist/` (differences are expected once the content has been edited)
 
-`node build.mjs` builds `dist/`, `node build.mjs --preview` builds `preview/`.
+Edits are requested in chat. `CLAUDE.md` describes how they are carried out.
+
+- `src/check.mjs`: content rules; the build stops if the content breaks one
+- `npm test`: tests for those rules
+
+`npm run build` (or `node build.mjs`) builds `dist/`, `node build.mjs --preview` builds `preview/`.
 `wrangler.jsonc` serves `dist/` as Cloudflare static assets.
 
 Google's image links expire. If the crawler reports a 403 for an image, run it again.

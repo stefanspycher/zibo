@@ -1,9 +1,11 @@
 // node build.mjs            -> dist/     the site for Cloudflare
 // node build.mjs --preview  -> preview/  all pages in one document, for a private preview
 import { readFile, writeFile, readdir, mkdir, rm, cp } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { layout, nav, main, footer, draft } from "./src/layout.mjs";
+import { check } from "./src/check.mjs";
 const root = dirname(fileURLToPath(import.meta.url)), at = (...p) => join(root, ...p);
 const preview = process.argv.includes("--preview"), out = preview ? "preview" : "dist";
 const json = async f => JSON.parse(await readFile(f, "utf8"));
@@ -11,6 +13,12 @@ const dir = async d => Promise.all((await readdir(at(d))).filter(f => f.endsWith
 const site = await json(at("content/site.json"));
 const data = Object.fromEntries(await dir("content/data"));
 const pages = (await dir("content/pages")).map(([, p]) => p);
+
+const problems = check({ site, data, pages, hasAsset: p => existsSync(at("public", p)) });
+if (problems.length) {
+  console.error(`Not built, the content has ${problems.length} problem(s):\n- ${problems.join("\n- ")}`);
+  process.exit(1);
+}
 
 const known = new Set();
 for (const p of pages.flatMap(p => [p.path, ...(p.aliases ?? [])])) {
