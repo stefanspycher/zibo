@@ -1,0 +1,11 @@
+{
+  "name": "zingge-bott",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.19.0" },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": { "wrangler": "4.177.0" }
+}
