@@ -6,62 +6,64 @@
   ],
   "issues": [
     {
-      "issue": "395 - Feb",
-      "week": "KW 6",
-      "deadline": "Dienstag, 20/01/2026"
+      "issue": "406 - Feb",
+      "week": "KW 5",
+      "deadline": "Mittwoch, 20/01/2027"
     },
     {
-      "issue": "396 - Mär",
-      "week": "KW 10",
-      "deadline": "Freitag, 20/02/2026"
-    },
-    {
-      "issue": "397 - Apr",
-      "week": "KW 14",
-      "deadline": "Donnerstag, 19/03/2026",
+      "issue": "407 - Mär",
+      "week": "KW 9",
+      "deadline": "Donnerstag, 18/02/2027",
       "highlight": true
     },
     {
-      "issue": "398 - Mai",
-      "week": "KW 19",
-      "deadline": "Montag, 20/04/2026"
-    },
-    {
-      "issue": "399 - Jun",
-      "week": "KW 23",
-      "deadline": "Mittwoch, 20/05/2026"
-    },
-    {
-      "issue": "400 - Jul/Aug",
-      "week": "KW 27",
-      "deadline": "Donnerstag, 18/06/2026",
+      "issue": "408 - Apr",
+      "week": "KW 13",
+      "deadline": "Donnerstag, 18/03/2027",
       "highlight": true
     },
     {
-      "issue": "401 - Sep",
-      "week": "KW 36",
-      "deadline": "Donnerstag, 20/08/2026"
+      "issue": "409 - Mai",
+      "week": "KW 18",
+      "deadline": "Dienstag, 20/04/2027"
     },
     {
-      "issue": "402 - Okt",
-      "week": "KW 41",
-      "deadline": "Sonntag, 20/09/2026"
+      "issue": "410 - Jun",
+      "week": "KW 22",
+      "deadline": "Donnerstag, 20/05/2027"
     },
     {
-      "issue": "403 - Nov",
-      "week": "KW 45",
-      "deadline": "Dienstag, 20/10/2026"
-    },
-    {
-      "issue": "404 - Dez",
-      "week": "KW 49",
-      "deadline": "Mittwoch, 18/11/2026",
+      "issue": "411 - Jul/Aug",
+      "week": "KW 26",
+      "deadline": "Donnerstag, 17/06/2027",
       "highlight": true
     },
     {
-      "issue": "405 - Jan",
+      "issue": "412 - Sep",
+      "week": "KW 35",
+      "deadline": "Donnerstag, 19/08/2027",
+      "highlight": true
+    },
+    {
+      "issue": "413 - Okt",
+      "week": "KW 40",
+      "deadline": "Montag, 20/09/2027"
+    },
+    {
+      "issue": "414 - Nov",
+      "week": "KW 44",
+      "deadline": "Mittwoch, 20/10/2027"
+    },
+    {
+      "issue": "415 - Dez",
+      "week": "KW 48",
+      "deadline": "Donnerstag, 18/11/2027",
+      "highlight": true
+    },
+    {
+      "issue": "416 - Jan",
       "week": "KW 1",
-      "deadline": "Donnerstag, 17/12/2026",
+      "deadline": "Donnerstag, 16/12/2027",
       "highlight": true
     }
   ]
