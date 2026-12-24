@@ -1,6 +1,6 @@
-# Zingge-Bott website (draft)
+# Zingge-Bott website
 
-Static site, no runtime dependencies. Cloudflare publishes `main` to https://zingge-bott.pages.dev (draft; the official site is still www.zingge-bott.ch).
+Static site, no runtime dependencies. Cloudflare publishes `main` to https://www.zingge-bott.ch (Cloudflare Pages, also at https://zingge-bott.pages.dev). DNS and email stay at Hostpoint: `www` is a CNAME to `zingge-bott.pages.dev`, and `zingge-bott.ch` without `www` is a Hostpoint domain redirect.
 
 - `content/site.json`: navigation, footer, logo, draft flag (banner and noindex)
 - `content/data/`: issue dates, team, templates, contact form

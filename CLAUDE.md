@@ -1,7 +1,7 @@
 # Zingge-Bott website
 
 German website of the Ormalingen village newspaper. Stefan asks for edits in chat and never opens a file.
-Nothing reaches `main` without his OK in chat, because Cloudflare publishes `main` automatically to https://zingge-bott.pages.dev.
+Nothing reaches `main` without his OK in chat, because Cloudflare publishes `main` automatically to https://www.zingge-bott.ch.
 
 ## Carrying out an edit
 
@@ -28,5 +28,5 @@ Undo: `git revert` the edit's commit and follow the same steps.
 - Deadlines are written `Dienstag, 20/01/2026`, in date order. `highlight` prints a deadline in bold.
 - Some facts appear more than once, such as "11 mal jährlich" and info@zingge-bott.ch. Search all of `content/` before you finish.
 - Text supports `**bold**` and `[label](/page)`. Everything else is plain text.
-- `draft` in `content/site.json` shows the draft banner and hides the site from search engines. Leave it on until the domain moves.
+- `draft` in `content/site.json` shows the draft banner and hides the site from search engines. It is off since the domain moved; leave it off.
 - Layout and new block types are code in `src/`. Say so before you change them for a content request.
