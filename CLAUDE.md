@@ -1,7 +1,7 @@
 # Zingge-Bott website
 
 German website of the Ormalingen village newspaper. Stefan asks for edits in chat and never opens a file.
-Nothing reaches `main` without his OK in chat, because Cloudflare publishes `main` automatically to https://zingge-bott.stefan-028.workers.dev.
+Nothing reaches `main` without his OK in chat, because Cloudflare publishes `main` automatically to https://zingge-bott.pages.dev.
 
 ## Carrying out an edit
 

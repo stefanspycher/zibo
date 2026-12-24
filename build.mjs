@@ -64,5 +64,8 @@ addEventListener("hashchange", show); show();
     await mkdir(dirname(f), { recursive: true });
     await writeFile(f, layout(site, p, ctx));
   }
+  // Without a 404.html, Cloudflare Pages answers every unknown address with the start page.
+  const missing = { path: "", title: `Seite nicht gefunden - ${site.name}`, heroTitle: "Seite nicht gefunden", sections: [] };
+  await writeFile(at(out, "404.html"), layout(site, missing, ctx));
 }
 console.log(`Built ${pages.length} pages into ${out}/`);
