@@ -16,16 +16,11 @@
     },
     {
       "label": "Kontakt",
-      "children": [
-        {
-          "label": "Formular",
-          "href": "/kontakt/formular"
-        },
-        {
-          "label": "Über uns",
-          "href": "/kontakt/über-uns"
-        }
-      ]
+      "href": "/kontakt/formular"
+    },
+    {
+      "label": "Über uns",
+      "href": "/kontakt/über-uns"
     }
   ],
   "footer": [
