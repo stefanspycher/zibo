@@ -1,6 +1,6 @@
 # Zingge-Bott website (draft)
 
-Static site, no runtime dependencies. Cloudflare publishes `main` to https://zingge-bott.stefan-028.workers.dev (draft; the official site is still www.zingge-bott.ch).
+Static site, no runtime dependencies. Cloudflare publishes `main` to https://zingge-bott.pages.dev (draft; the official site is still www.zingge-bott.ch).
 
 - `content/site.json`: navigation, footer, logo, draft flag (banner and noindex)
 - `content/data/`: issue dates, team, templates, contact form
@@ -15,6 +15,6 @@ Edits are requested in chat. `CLAUDE.md` describes how they are carried out.
 - `npm test`: tests for those rules
 
 `npm run build` (or `node build.mjs`) builds `dist/`, `node build.mjs --preview` builds `preview/`.
-`wrangler.jsonc` serves `dist/` as Cloudflare static assets.
+Cloudflare Pages project `zingge-bott`: build command `npm run build`, output folder `dist`. `wrangler.jsonc` only serves the old Worker at workers.dev.
 
 Google's image links expire. If the crawler reports a 403 for an image, run it again.
