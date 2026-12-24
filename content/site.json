@@ -15,17 +15,12 @@
       "href": "/publizieren"
     },
     {
-      "label": "Kontakt",
-      "children": [
-        {
-          "label": "Formular",
-          "href": "/kontakt/formular"
-        },
-        {
-          "label": "Über uns",
-          "href": "/kontakt/über-uns"
-        }
-      ]
+      "label": "Formular",
+      "href": "/kontakt/formular"
+    },
+    {
+      "label": "Über uns",
+      "href": "/kontakt/über-uns"
     }
   ],
   "footer": [
