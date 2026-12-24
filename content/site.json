@@ -2,7 +2,7 @@
   "name": "Zingge-Bott",
   "tagline": "Ormalinger Dorfzeitung",
   "lang": "de-CH",
-  "draft": true,
+  "draft": false,
   "logo": "/assets/logo.png",
   "heroImage": "/assets/dorf.jpg",
   "nav": [
