@@ -30,3 +30,5 @@ breaks("deadlines out of order", c => { c.data.ausgaben.issues[10].deadline = "D
 breaks("missing picture", c => { c.data.team[0].image = "/assets/team/nobody.jpg"; }, /picture not found/);
 breaks("empty text", c => { c.pages.find(p => p.path === "/startseite").sections[0].blocks[0].text = " "; }, /"text" is missing or empty/);
 breaks("unknown block type", c => { c.pages[0].sections[0].blocks.push({ type: "video" }); }, /unknown block type "video"/);
+breaks("page without description", c => { delete c.pages[0].description; }, /"description" is missing or empty/);
+breaks("publisher address differs from the footer", c => { c.site.publisher.street = "Hauptstrasse 1"; }, /is not the one in the footer/);

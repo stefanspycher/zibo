@@ -26,7 +26,15 @@ export const check = ({ site, data, pages, hasAsset }) => {
     if (typeof src !== "string" || !src.startsWith("/assets/") || !hasAsset(src)) bad(where, `picture not found: ${src}`);
   };
 
-  filled("site.json", site, ["name", "tagline", "lang", "logo"]);
+  filled("site.json", site, ["name", "tagline", "lang", "logo", "url"]);
+  image("site.json", site.heroImage);
+  // The address for search engines must say the same as the footer people read.
+  filled("site.json, publisher", site.publisher, ["street", "postalCode", "locality", "telephone", "email"]);
+  const digits = text => String(text).replace("(0)", "").replace(/\s/g, "");
+  const footer = digits(site.footer.flat().join("\n"));
+  for (const [key, value] of Object.entries(site.publisher ?? {})) {
+    if (value && !footer.includes(digits(value))) bad("site.json, publisher", `"${key}" (${value}) is not the one in the footer`);
+  }
   image("site.json", site.logo);
 
   let previous;
@@ -57,7 +65,7 @@ export const check = ({ site, data, pages, hasAsset }) => {
 
   for (const page of pages) {
     const where = `page ${page.path}`;
-    filled(where, page, ["path", "title", "heroTitle"]);
+    filled(where, page, ["path", "title", "description", "heroTitle"]);
     page.sections.forEach((section, i) => {
       const at = `${where}, section ${i + 1}`;
       if (!STYLES.includes(section.style ?? "plain")) bad(at, `unknown style "${section.style}"`);
