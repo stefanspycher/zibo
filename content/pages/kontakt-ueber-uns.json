@@ -10,6 +10,58 @@
           "type": "team"
         }
       ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wie der Zingge-Bott entstand"
+        },
+        {
+          "type": "text",
+          "text": "Früher sass man abends vor dem Haus zusammen und hatte füreinander Zeit. Man traf sich in der «Cheesi», in der Dorfbeiz oder auf der Ruhebank. Ende der 1980er-Jahre waren viele dieser Treffpunkte verschwunden. In einer Zukunftswerkstatt kamen damals zahlreiche Einwohnerinnen und Einwohner an mehreren Abenden zusammen und sprachen über ihre Kritik, ihre Wünsche und ihre Ideen für das Zusammenleben im Dorf. Eines der Projekte, die daraus hervorgingen: eine eigene Dorfzeitung."
+        },
+        {
+          "type": "text",
+          "text": "Das Ziel war, das gewachsene Dorf wieder näher zusammenzubringen. Alteingesessene und Zugezogene, Vereine, Schule, Kirche und Behörden sollten eine gemeinsame Plattform erhalten, auf der man sich informieren und offen die Meinung sagen kann, konfessionell und politisch neutral. Manche befürchteten, es werde ein «Pfarrblättli». Und selbst einer der Initianten fragte sich, ob das Ganze vielleicht nur eine Utopie sei."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Ein Name, der Programm ist"
+        },
+        {
+          "type": "text",
+          "text": "Den Namen suchte man mit einem Wettbewerb. Aus vielen originellen Vorschlägen gewann «Zingge-Bott». Der Zinggen ist ein Dorfteil, den viele als Herz von Ormalingen empfinden: ein Ort, an dem man sich begegnet und den Dorfschwatz pflegt. Ein «Zingge» ist aber auch eine Nase, und eine Dorfzeitung sollte eine gute haben und riechen, wo es brenzlig wird. Der «Bott» schliesslich verkündet, was gestern war, was heute ist und was morgen sein könnte."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Handarbeit, Käseplatten und Wein"
+        },
+        {
+          "type": "text",
+          "text": "Im März 1990 erschien die erste Ausgabe: geplant als achtseitige Monatszeitung mit einer Auflage von 700 Exemplaren, gratis in alle Haushaltungen. Ein einmaliger Beitrag und ein Darlehen der Gemeinde halfen beim Start."
+        },
+        {
+          "type": "text",
+          "text": "Die Anfänge waren aufwendig. Alle eingereichten Texte mussten von Hand abgetippt und das Layout mühsam dem vorhandenen Platz angepasst werden. Nach einigen schweisstreibenden Ausgaben folgte die erste grosse Anschaffung: ein Schreibcomputer, ein wahres Riesenmöbel. Das Team berichtete über Baustellen, Eröffnungen und Jubiläen, führte Interviews und beschrieb Wanderungen. Die Redaktionssitzungen fanden in privaten Stuben statt. Zuerst kam die Arbeit, dann Käseplatten und Wein. Es wurde heiss diskutiert, viel gelacht und oft ziemlich spät."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "30 Jahre später"
+        },
+        {
+          "type": "text",
+          "text": "Nicht immer lief alles harmonisch: Es gab finanzielle Hürden und kritische Stimmen. Doch die Idee hat sich bewährt. Zum 30-Jahr-Jubiläum im Jahr 2020 zählte die Auflage 1122 Exemplare, die Zeitung hatte im Schnitt 22 Seiten und erschien weiterhin elfmal im Jahr. Inserate und Beiträge der Einwohner-, Kirch- und Bürgergemeinde sicherten die Finanzierung."
+        },
+        {
+          "type": "text",
+          "text": "Geblieben ist auch das Wichtigste: Der Zingge-Bott wird ehrenamtlich und mit viel Herzblut gemacht. Und er lebt davon, dass das Dorf mitschreibt, mit Berichten, Geschichten, Anekdoten, Leserbriefen, Zeichnungen und besonderen Fotos."
+        }
+      ]
     }
   ]
 }
