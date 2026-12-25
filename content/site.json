@@ -2,6 +2,14 @@
   "name": "Zingge-Bott",
   "tagline": "Ormalinger Dorfzeitung",
   "lang": "de-CH",
+  "url": "https://www.zingge-bott.ch",
+  "publisher": {
+    "street": "Konsumstrasse 91a",
+    "postalCode": "4466",
+    "locality": "Ormalingen",
+    "telephone": "+41 61 983 15 08",
+    "email": "info@zingge-bott.ch"
+  },
   "draft": false,
   "logo": "/assets/logo.png",
   "heroImage": "/assets/dorf.jpg",

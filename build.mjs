@@ -4,7 +4,7 @@ import { readFile, writeFile, readdir, mkdir, rm, cp } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { layout, nav, main, footer, draft } from "./src/layout.mjs";
+import { layout, canonical, nav, main, footer, draft } from "./src/layout.mjs";
 import { check } from "./src/check.mjs";
 const root = dirname(fileURLToPath(import.meta.url)), at = (...p) => join(root, ...p);
 const preview = process.argv.includes("--preview"), out = preview ? "preview" : "dist";
@@ -67,5 +67,12 @@ addEventListener("hashchange", show); show();
   // Without a 404.html, Cloudflare Pages answers every unknown address with the start page.
   const missing = { path: "", title: `Seite nicht gefunden - ${site.name}`, heroTitle: "Seite nicht gefunden", sections: [] };
   await writeFile(at(out, "404.html"), layout(site, missing, ctx));
+  await writeFile(at(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${pages.map(p => `<url><loc>${canonical(site, p)}</loc></url>`).join("\n")}
+</urlset>
+`);
+  // A draft keeps its noindex tag and is not advertised in a sitemap.
+  await writeFile(at(out, "robots.txt"), `User-agent: *\nAllow: /\n${site.draft ? "" : `Sitemap: ${site.url}/sitemap.xml\n`}`);
 }
 console.log(`Built ${pages.length} pages into ${out}/`);
