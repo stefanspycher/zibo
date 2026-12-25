@@ -29,6 +29,10 @@
     {
       "label": "Über uns",
       "href": "/kontakt/über-uns"
+    },
+    {
+      "label": "Häufige Fragen",
+      "href": "/haeufige-fragen"
     }
   ],
   "footer": [
