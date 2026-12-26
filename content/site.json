@@ -15,10 +15,6 @@
   "heroImage": "/assets/dorf.jpg",
   "nav": [
     {
-      "label": "Startseite",
-      "href": "/startseite"
-    },
-    {
       "label": "Publizieren",
       "href": "/publizieren"
     },
