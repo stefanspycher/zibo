@@ -36,7 +36,16 @@
         },
         {
           "type": "text",
-          "text": "**[Noch offen: Begründung]**"
+          "text": "Dafür gibt es mehrere Gründe:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Finanzierung:** Die Zeitung wird durch Abos und Inserate mitgetragen. Frei verfügbare Online-Ausgaben könnten beides schwächen.",
+            "**Persönlichkeitsschutz:** Namen und Fotos von Menschen aus dem Dorf sollen nicht weltweit auffindbar sein.",
+            "**Urheberrechte:** Bei eingesandten Bildern auch die Rechte für eine Online-Veröffentlichung zu prüfen, übersteigt unsere Möglichkeiten.",
+            "**Aufwand:** Unser ehrenamtliches Team kann eine Online-Ausgabe nicht zusätzlich betreuen."
+          ]
         },
         {
           "type": "heading",
