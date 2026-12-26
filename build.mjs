@@ -37,7 +37,8 @@ await rm(at(out), { recursive: true, force: true });
 await cp(at("public"), at(out), { recursive: true });
 await cp(at("src/style.css"), at(out, "style.css"));
 if (preview) {
-  const order = site.nav.flatMap(i => i.children ?? [i]).map(i => pages.find(p => p.path === i.href));
+  // The start page is reached through the logo, so it is not in the menu.
+  const order = [{ href: "/startseite" }, ...site.nav.flatMap(i => i.children ?? [i])].map(i => pages.find(p => p.path === i.href));
   await writeFile(at(out, "index.html"), `<!DOCTYPE html>
 <html lang="${site.lang}"><head><meta charset="utf-8"><title>Entwurf Zingge-Bott</title>
 <meta name="claude:search" content="Private draft preview of a rebuilt German village newspaper website with four pages: start, publishing guidelines, contact form and team. Switch pages with the navigation at the top.">

@@ -1,0 +1,125 @@
+{
+  "path": "/haeufige-fragen",
+  "title": "Häufige Fragen – Zingge-Bott Ormalingen",
+  "description": "Antworten zur Ormalinger Dorfzeitung Zingge-Bott: Abonnieren, Mitarbeiten, Inserieren und Beiträge einreichen.",
+  "heroTitle": "Häufige Fragen",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Ausgaben und Abo"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Wie oft erscheint der Zingge-Bott?"
+        },
+        {
+          "type": "text",
+          "text": "Er erscheint 11 mal jährlich gratis in allen Ormalinger Haushalten. Die Daten finden Sie auf der [Startseite](/startseite)."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Ich wohne nicht in Ormalingen. Kann ich die Zeitung abonnieren?"
+        },
+        {
+          "type": "text",
+          "text": "Ja. Das Jahresabo kostet CHF 50.00. Rufen Sie uns an (+41 (0)61 983 15 08) oder schreiben Sie an info@zingge-bott.ch."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Warum gibt es die Ausgaben nicht online?"
+        },
+        {
+          "type": "text",
+          "text": "Dafür gibt es mehrere Gründe:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Finanzierung:** Die Zeitung wird durch Abos und Inserate mitgetragen. Frei verfügbare Online-Ausgaben könnten beides schwächen.",
+            "**Persönlichkeitsschutz:** Namen und Fotos von Menschen aus dem Dorf sollen nicht weltweit auffindbar sein.",
+            "**Urheberrechte:** Bei eingesandten Bildern auch die Rechte für eine Online-Veröffentlichung zu prüfen, übersteigt unsere Möglichkeiten.",
+            "**Aufwand:** Unser ehrenamtliches Team kann eine Online-Ausgabe nicht zusätzlich betreuen."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Kann ich eine einzelne Ausgabe elektronisch erhalten?"
+        },
+        {
+          "type": "text",
+          "text": "In der Regel nicht. In Ausnahmefällen, zum Beispiel für eigene Beiträge oder für Recherchen, ist das möglich. Fragen Sie uns unter info@zingge-bott.ch."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Mitmachen"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Wie kann ich im Team mitarbeiten?"
+        },
+        {
+          "type": "text",
+          "text": "Der Zingge-Bott wird ehrenamtlich gemacht. Wenn Sie mitarbeiten möchten, schreiben Sie an info@zingge-bott.ch oder nutzen Sie das [Kontaktformular](/kontakt/formular). Wer heute dabei ist, sehen Sie unter [Über uns](/kontakt/über-uns)."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Inserate und Beiträge"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Wie kann ich inserieren?"
+        },
+        {
+          "type": "text",
+          "text": "Gestalten Sie Ihr Inserat mit unseren Vorlagen und senden Sie es an info@zingge-bott.ch. Ein Inserat kostet je nach Format CHF 50.00 bis 200.00. Vorlagen und Preise finden Sie unter [Publizieren](/publizieren)."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Bis wann muss ich meinen Beitrag einreichen?"
+        },
+        {
+          "type": "text",
+          "text": "Bis zum Redaktionsschluss der gewünschten Ausgabe, siehe [Startseite](/startseite). Zu spät eingesendete Publikationen können grundsätzlich nicht mehr beachtet werden."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Was kann ich einreichen?"
+        },
+        {
+          "type": "text",
+          "text": "Berichte über vergangene Anlässe, Vorankündigungen von Veranstaltungen, Leserbriefe und Inserate. Die Regeln dazu stehen unter [Publizieren](/publizieren)."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Kostet ein Leserbrief etwas?"
+        },
+        {
+          "type": "text",
+          "text": "Wer in Ormalingen wohnt, kann Leserbriefe kostenlos publizieren. Sie sollten höchstens ca. 2'000 Zeichen inklusive Leerzeichen lang sein."
+        }
+      ]
+    }
+  ]
+}

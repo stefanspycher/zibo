@@ -15,10 +15,6 @@
   "heroImage": "/assets/dorf.jpg",
   "nav": [
     {
-      "label": "Startseite",
-      "href": "/startseite"
-    },
-    {
       "label": "Publizieren",
       "href": "/publizieren"
     },
@@ -29,6 +25,10 @@
     {
       "label": "Über uns",
       "href": "/kontakt/über-uns"
+    },
+    {
+      "label": "Häufige Fragen",
+      "href": "/haeufige-fragen"
     }
   ],
   "footer": [
